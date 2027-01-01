@@ -6,7 +6,7 @@
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
 [![Test CI](https://github.com/remotex-labs/xStruct/actions/workflows/ci.yml/badge.svg)](https://github.com/remotex-labs/xStruct/actions/workflows/ci.yml)
 [![Discord](https://img.shields.io/discord/1364348850696884234?logo=Discord&label=Discord)](https://discord.gg/psV9grS9th)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/remotex-labs/xStruct)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/remotex-labs/xStruct)
 
 A TypeScript library for defining, serializing, and deserializing binary data structures. Describe a layout once
 with a plain object and short field strings such as `u32le`, `f64be`, or `utf8[32]`, then convert between
